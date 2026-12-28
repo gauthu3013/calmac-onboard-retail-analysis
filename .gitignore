@@ -1,0 +1,7 @@
+# The client dataset is not published
+data/*.xlsx
+data/*.csv
+*.xlsx
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
