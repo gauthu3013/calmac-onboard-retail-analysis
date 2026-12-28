@@ -6,6 +6,8 @@ An end-to-end analysis of onboard retail for **Caledonian MacBrayne (CalMac Ferr
 
 **Notebook:** [`notebooks/calmac_onboard_retail_analysis.ipynb`](notebooks/calmac_onboard_retail_analysis.ipynb)
 
+**Presentation:** [`presentation/CalMac_onboard_retail_deck.pdf`](presentation/CalMac_onboard_retail_deck.pdf) (10-slide summary for a non-technical audience)
+
 ---
 
 ## The question
@@ -62,6 +64,8 @@ An end-to-end analysis of onboard retail for **Caledonian MacBrayne (CalMac Ferr
 
 **Longer term:** an onboard-only island collectible range (flagship idea), a retail format for short crossings, loyalty rebuilt around basket size, and no new spending on blanket discounts.
 
+![Local-supplier spend by segment](images/12_local_supplier_index.png)
+
 ![Impact vs effort](images/11_impact_effort.png)
 
 ## Limitations (read before quoting the numbers)
@@ -77,6 +81,7 @@ An end-to-end analysis of onboard retail for **Caledonian MacBrayne (CalMac Ferr
 ```
 notebooks/   the full analysis notebook, with outputs
 images/      charts exported from the notebook
+presentation/ slide deck (PDF)
 data/        description of the (unpublished) client dataset
 requirements.txt
 ```
