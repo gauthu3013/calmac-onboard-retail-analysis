@@ -6,8 +6,6 @@ An end-to-end analysis of onboard retail for **Caledonian MacBrayne (CalMac Ferr
 
 **Notebook:** [`notebooks/calmac_onboard_retail_analysis.ipynb`](notebooks/calmac_onboard_retail_analysis.ipynb)
 
-**Presentation:** [`presentation/CalMac_onboard_retail_deck.pdf`](presentation/CalMac_onboard_retail_deck.pdf) (10-slide summary for a non-technical audience)
-
 ---
 
 ## The question
